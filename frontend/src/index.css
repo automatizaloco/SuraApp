@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #13a4ec;
+  --color-background-light: #f6f7f8;
+  --color-background-dark: #101c22;
+
+  /* Extended Palette for Database Manager */
+  --color-surface-dark: #1f2b33;
+  --color-surface-light: #ffffff;
+  --color-border-dark: #283339;
+  --color-border-light: #e5e7eb;
+  --color-text-secondary-dark: #9db0b9;
+  --color-text-secondary-light: #6b7280;
+
+  --color-card-dark: #18242a;
+  --color-card-darker: #111618;
+  --color-card-light: #ffffff;
+
+  --color-whatsapp-green: #005c4b;
+  --color-whatsapp-bg: #0b141a;
+
+  --font-display: "Inter", sans-serif;
+
+  --color-sura-blue: #0033A0;
+
+  @keyframes fade-in-up {
+    0% {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  --animate-fade-in-up: fade-in-up 0.3s ease-out forwards;
+}
+
+@layer base {
+  body {
+    @apply font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-white antialiased overflow-hidden;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* Custom scrollbar for tables */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #283339;
+    border-radius: 4px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #3b4b54;
+  }
+
+  .whatsapp-pattern {
+    background-color: #0b141a;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDq6vF-qZgGCShtF0L0fqv7xaZ8vNEw83I_wOvSmAaFpIocKjS2Vzqbmf-zGOl7GmkrCsvaLQCHdNDfD5lyAOBMpa-WTS_BSr_3cn8qxYb1jTycdKvbjIiS7wVtM1Of8iXUAL0tApwk4uBK23CY2w396cgh3hLEf-8xlX8yEVdjnV1m8kf6sSmtCpKSGsnPukgp5L4TTAYOxlQOTGvXcVhu9HhwA30burFpbECiK29l4OloUHve6wD-FFDgd8o5L87epengbDK8OvE)
+  }
+}
